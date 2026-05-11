@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="cards">
+       
+        <div class="card">
+            <img src="/CARDS/fota.png" alt="Fota">
+            <div class="countainer">
+                <h4><b>Fulano de Tal</b></h4>
+                <p>Pedreiro e Pizzaiolo</p>
+            </div>
+        </div>
+       
+        <div class="card">
+            <img src="/CARDS/fota.png" alt="Fota">
+            <div class="countainer">
+                <h4><b>Ciclano</b></h4>
+                <p>Arquiteto e Youtuber</p>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="/CARDS/fota.png" alt="Fota">
+            <div class="countainer">
+                <h4><b>Beltrano</b></h4>
+                <p>Médico e Influencer</p>
+            </div>
+        </div>
+    </div>    
+</body>
+</html>
